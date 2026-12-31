@@ -1,4 +1,19 @@
+# Version control and forge metadata. sdre.yml checks out with fetch-depth: 0,
+# so .git is a full-history clone and is normally the bulk of the build context.
+.git
+.github
+.gitattributes
+.gitignore
+# Nix dev shell, direnv and local tooling
 .direnv
-source-stubs
-.pre-commit-config.yaml
 .envrc
+.dictionary.txt
+.pre-commit-config.yaml
+flake.lock
+flake.nix
+renovate.json
+source-stubs
+# Documentation and licensing
+*.md
+*.MD
+LICENSE
